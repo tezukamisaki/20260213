@@ -1,0 +1,33 @@
+/* スクロールに合わせて文字色を変える */
+.heading {
+  background-image: linear-gradient(
+    45deg,
+    rgb(37, 47, 255) 0%,
+    rgb(124, 192, 226) 50%,
+    rgb(242, 233, 102) 120%
+  );
+  -webkit-text-fill-color: transparent;
+  text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 6rem 0 2rem;
+}
+
+/* 基本スタイル */
+body {
+  padding: 1rem;
+}
+h1 {
+  text-align: center;
+  margin: 50vh 0;
+}
+p {
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+main {
+  max-width: 800px;
+  margin: 0 auto 500px;
+}
